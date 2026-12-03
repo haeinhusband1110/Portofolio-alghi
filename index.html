@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alzz | Web Developer & Designer Portfolio</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Boxicons CDN untuk Ikon Sosial Media & Tema -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- Menghubungkan ke file CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="header">
+    <a href="#home" class="logo">Portofolio<span>.</span></a>
+
+    <nav class="navbar" id="navbar">
+      <a href="#home" class="active" data-i18n="nav_home">Beranda</a>
+      <a href="#about" data-i18n="nav_about">Tentang</a>
+      <a href="#services" data-i18n="nav_services">Layanan</a>
+      <a href="#portfolio" data-i18n="nav_portfolio">Portofolio</a>
+      <a href="#certificates" data-i18n="nav_cert">Sertifikat</a>
+      <a href="#contact" data-i18n="nav_contact">Kontak</a>
+    </nav>
+
+    <!-- Kontrol Bahasa, Tema & Menu Mobile -->
+    <div class="header-controls">
+      <button class="control-btn" id="langBtn" aria-label="Ganti Bahasa">EN</button>
+      <button class="control-btn" id="themeBtn" aria-label="Ganti Tema">
+        <i class="bx bx-sun"></i>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME SECTION -->
+    <section class="home section" id="home">
+      <div class="home-content reveal">
+        <p class="eyebrow" data-i18n="home_eyebrow">SELAMAT DATANG DI PORTOFOLIO SAYA</p>
+
+        <h1><span class="plain-text" data-i18n="home_greeting">Halo, saya</span> <span>Alzz</span></h1>
+
+        <h2>
+          <span class="plain-text" data-i18n="home_role_prefix">Saya seorang</span> <span id="typingText"></span><span class="cursor">|</span>
+        </h2>
+
+        <p data-i18n="home_desc">
+          Saya Shahihul Alghifari Raharjo. Saya membuat website modern yang responsif dan mudah digunakan.
+          Halaman ini dibangun menggunakan HTML, CSS, dan JavaScript dengan standar industri terbaik.
+        </p>
+
+        <div class="buttons">
+          <a href="#contact" class="btn primary" data-i18n="btn_contact">Hubungi Saya</a>
+          <a href="#portfolio" class="btn secondary" data-i18n="btn_projects">Lihat Project</a>
+        </div>
+
+        <div class="socials">
+          <a href="#" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+          <a href="https://instagram.com/onlyhaein320/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/alzz-x-hae-in-062ba344a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+        </div>
+      </div>
+
+      <!-- Visual & Foto Profil dengan Animasi Blob -->
+      <div class="home-visual reveal">
+        <div class="blob"></div>
+        <div class="home-image">
+          <img src="25777.png" alt="Foto Profil Shahihul Alghifari Raharjo">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+      <div class="section-title reveal">
+        <p data-i18n="about_eyebrow">TENTANG SAYA</p>
+        <h2><span class="plain-text" data-i18n="about_title_1">Tentang</span> <span data-i18n="about_title_2">Saya</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <h3 data-i18n="about_heading">Siapa Saya?</h3>
+          <p data-i18n="about_desc">
+            Halo, saya Shahihul Alghifari Raharjo, biasa dipanggil Al atau Alzz. Saya adalah seorang pelajar dari SMK Krian 1
+            jurusan Rekayasa Perangkat Lunak (RPL) yang memiliki minat besar di bidang pengembangan web dan desain antarmuka. 
+            Saya selalu bersemangat mempelajari teknologi baru dan mengaplikasikannya ke dalam proyek nyata yang solutif.
+          </p>
+          <a href="#contact" class="text-link" data-i18n="about_cta">Mari bekerja sama →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services section" id="services">
+      <div class="section-title reveal">
+        <p data-i18n="services_eyebrow">APA YANG SAYA KERJAKAN</p>
+        <h2><span class="plain-text" data-i18n="services_title_1">Layanan</span> <span data-i18n="services_title_2">Saya</span></h2>
+      </div>
+
+      <div class="card-grid">
+        <article class="service-card reveal">
+          <div class="icon"><i class="bx bx-code-alt"></i></div>
+          <h3 data-i18n="srv_1_title">Pengembangan Web</h3>
+          <p data-i18n="srv_1_desc">Membangun website interaktif, dinamis, dan fungsional berstandar tinggi menggunakan HTML5, CSS3, dan JavaScript ES6+ modern.</p>
+          <ul class="service-list">
+            <li data-i18n="srv_1_li1">Clean & Modular Code</li>
+            <li data-i18n="srv_1_li2">Optimized Performance</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="icon"><i class="bx bx-devices"></i></div>
+          <h3 data-i18n="srv_2_title">Desain Responsif</h3>
+          <p data-i18n="srv_2_desc">Memastikan tampilan tata letak website menyesuaikan secara mulus dan rapi di berbagai ukuran layar, mulai dari desktop, tablet, hingga smartphone.</p>
+          <ul class="service-list">
+            <li data-i18n="srv_2_li1">Mobile-First Approach</li>
+            <li data-i18n="srv_2_li2">Flexible Grid & Flexbox</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="icon"><i class="bx bx-palette"></i></div>
+          <h3 data-i18n="srv_3_title">Desain UI/UX</h3>
+          <p data-i18n="srv_3_desc">Merancang antarmuka pengguna yang bersih, estetis, dan intuitif guna memberikan pengalaman berinternet yang sangat nyaman bagi pengunjung.</p>
+          <ul class="service-list">
+            <li data-i18n="srv_3_li1">User Centered Design</li>
+            <li data-i18n="srv_3_li2">Modern Color Palette</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section class="portfolio section" id="portfolio">
+      <div class="section-title reveal">
+        <p data-i18n="port_eyebrow">HASIL PEKERJAAN</p>
+        <h2><span class="plain-text" data-i18n="port_title_1">Project</span> <span data-i18n="port_title_2">Terbaru</span></h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-image p1">
+            <img src="kakangku.jpg" alt="Video Kangkung">
+            <div class="zoom-overlay"><i class="bx bx-search-alt"></i></div>
+          </div>
+          <div class="project-info">
+            <h3 data-i18n="proj_1_title">Video Kangkung</h3>
+            <p data-i18n="proj_1_desc">Dokumentasi video mendalam mengenai tugas praktik budidaya teknik menanam kangkung secara hidroponik dan konvensional.</p>
+            <span class="project-tag">Multimedia</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image p2">
+            <img src="2499.png" alt="Dashboard Blogger Artikel">
+            <div class="zoom-overlay"><i class="bx bx-search-alt"></i></div>
+          </div>
+          <div class="project-info">
+            <h3 data-i18n="proj_2_title">Dashboard Blogger Artikel</h3>
+            <p data-i18n="proj_2_desc">Tampilan antarmuka dashboard manajemen postingan blog yang memuat berbagai artikel edukatif tentang perangkat keras komputer.</p>
+            <span class="project-tag">Blogger / Content</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image p3">
+            <img src="25787.jpg" alt="Portofolio Personal">
+            <div class="zoom-overlay"><i class="bx bx-search-alt"></i></div>
+          </div>
+          <div class="project-info">
+            <h3 data-i18n="proj_3_title">Portofolio Personal</h3>
+            <p data-i18n="proj_3_desc">Website portofolio personal interaktif dan responsif tingkat lanjut yang dirancang dari nol dengan fitur ganti bahasa dan tema.</p>
+            <span class="project-tag">Web Development</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES SECTION -->
+    <section class="certificates section" id="certificates">
+      <div class="section-title reveal">
+        <p data-i18n="cert_eyebrow">PENCAPAIAN & KEAHLIAN</p>
+        <h2><span class="plain-text" data-i18n="cert_title_1">Sertifikat</span> <span data-i18n="cert_title_2">Saya</span></h2>
+      </div>
+
+      <div class="cert-grid">
+        <article class="cert-card reveal">
+          <div class="cert-image">
+            <img src="24324.jpg" alt="Introduction to HTML Certificate">
+            <div class="zoom-overlay"><i class="bx bx-search-alt"></i></div>
+          </div>
+          <div class="cert-info">
+            <h3 data-i18n="cert_1_title">Introduction to HTML</h3>
+            <p class="cert-issuer" data-i18n="cert_1_issuer">Penerbit: Sololearn</p>
+            <p data-i18n="cert_1_desc">Sertifikasi penyelesaian kursus dasar pemahaman teoretis dan praktis dalam menyusun struktur halaman web menggunakan HTML.</p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-image">
+            <img src="24617.jpg" alt="Introduction to CSS Certificate">
+            <div class="zoom-overlay"><i class="bx bx-search-alt"></i></div>
+          </div>
+          <div class="cert-info">
+            <h3 data-i18n="cert_2_title">Introduction to CSS</h3>
+            <p class="cert-issuer" data-i18n="cert_2_issuer">Penerbit: Sololearn</p>
+            <p data-i18n="cert_2_desc">Sertifikasi penyelesaian kursus dalam menguasai styling, tata letak, dan desain estetika antarmuka web menggunakan CSS.</p>
+          </div>
+        </article>
+
+        <!-- Sertifikat / Desain UI (Menggunakan gambar 25903.jpg) -->
+        <article class="cert-card reveal">
+          <div class="cert-image">
+            <img src="25903.jpg" alt="Desain UI & Kodingan Web">
+            <div class="zoom-overlay"><i class="bx bx-search-alt"></i></div>
+          </div>
+          <div class="cert-info">
+            <h3 data-i18n="cert_3_title">Pengantar Desain UI/UX</h3>
+            <p class="cert-issuer" data-i18n="cert_3_issuer">Penerbit: SMK Krian 1</p>
+            <p data-i18n="cert_3_desc">Pelatihan khusus mengenai prinsip dasar perancangan antarmuka pengguna digital, wireframing, dan kenyamanan navigasi pengguna.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+      <div class="section-title reveal">
+        <p data-i18n="contact_eyebrow">HUBUNGI SAYA</p>
+        <h2><span class="plain-text" data-i18n="contact_title_1">Kontak</span> <span data-i18n="contact_title_2">Saya</span></h2>
+      </div>
+
+      <div class="sosmed-container reveal">
+        <a href="https://www.linkedin.com/in/alzz-x-hae-in-062ba344a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="btn-sosmed linkedin">
+          <i class="bx bxl-linkedin-square"></i> LinkedIn
+        </a>
+        <a href="https://instagram.com/onlyhaein320/" target="_blank" rel="noopener noreferrer" class="btn-sosmed instagram">
+          <i class="bx bxl-instagram"></i> Instagram
+        </a>
+        <a href="https://tiktok.com/@alzz7025/" target="_blank" rel="noopener noreferrer" class="btn-sosmed tiktok">
+          <i class="bx bxl-tiktok"></i> TikTok
+        </a>
+        <a href="https://youtube.com/@AlzzX-l2b/" target="_blank" rel="noopener noreferrer" class="btn-sosmed youtube">
+          <i class="bx bxl-youtube"></i> YouTube
+        </a>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="input-row">
+          <input type="text" placeholder="Nama Lengkap" data-i18n-placeholder="form_name" required>
+          <input type="email" placeholder="Alamat Email" data-i18n-placeholder="form_email" required>
+        </div>
+        <input type="text" placeholder="Subjek Pesan" data-i18n-placeholder="form_subject" required>
+        <textarea rows="6" placeholder="Tulis pesan kamu di sini..." data-i18n-placeholder="form_message" required></textarea>
+        <button class="btn primary" type="submit" data-i18n="form_submit">Kirim Pesan</button>
+        <p class="form-message" id="formMessage"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- POPUP / LIGHTBOX MODAL (ZOOM GAMBAR & TULISAN) -->
+  <div class="image-modal" id="imageModal">
+    <div class="modal-box">
+      <span class="modal-close" id="modalClose">&times;</span>
+      <img class="modal-content" id="modalImg" alt="Detail Image">
+      <div class="modal-text-wrap">
+        <h3 id="modalTitle"></h3>
+        <p id="modalCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p data-i18n="footer_text">© 2026 Alzz Portfolio. Dibuat dengan HTML, CSS & JavaScript.</p>
+    <a href="#home" aria-label="Kembali ke atas"><i class="bx bx-up-arrow-alt"></i></a>
+  </footer>
+
+  <!-- Menghubungkan ke file JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
